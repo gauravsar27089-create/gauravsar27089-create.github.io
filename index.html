@@ -14,7 +14,7 @@
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Hyperdigitracy" />
   <meta property="og:title" content="Gaurav Balasaheb Sarode — Founder of Hyperdigitracy" />
-  <meta property="og:description" content="Founder of Hyperdigitracy building Swamiraj AI, Python database systems, and Digital Seva Services for form filling and government job updates." />
+  <meta property="og:description" content="Founder of Hyperdigitracy building Swamiraj AI, Python 3.13 automation tools, and Digital Seva Services for form filling and government job updates." />
   <meta property="og:url" content="https://gauravsar27089-create.github.io/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Gaurav Balasaheb Sarode — Founder of Hyperdigitracy" />
@@ -34,7 +34,7 @@
         "url": "https://gauravsar27089-create.github.io/",
         "name": "Gaurav Balasaheb Sarode — Founder of Hyperdigitracy",
         "dateCreated": "2026-12-24T00:00:00+05:30",
-        "dateModified": "2026-12-24T18:15:00+05:30",
+        "dateModified": "2026-12-24T18:24:00+05:30",
         "mainEntity": {
           "@id": "https://gauravsar27089-create.github.io/#person"
         }
@@ -45,7 +45,7 @@
         "name": "Gaurav Balasaheb Sarode",
         "alternateName": ["Gaurav Sarode"],
         "jobTitle": "Founder & Python Automation Developer",
-        "description": "Founder of Hyperdigitracy building Swamiraj AI, Python database systems, and the Digital Seva Services public platform for form filling and government job updates.",
+        "description": "Founder of Hyperdigitracy building Swamiraj AI, local-first desktop automation tools, and the Digital Seva Services public platform for form filling and government job updates.",
         "url": "https://gauravsar27089-create.github.io/",
         "homeLocation": {
           "@type": "Place",
@@ -58,7 +58,7 @@
           "Python 3.13",
           "Local AI Automation",
           "Desktop Software Development",
-          "Database Systems",
+          "Document & OCR Automation",
           "Digital Public Services"
         ],
         "sameAs": [
@@ -96,23 +96,12 @@
         "name": "Swamiraj AI",
         "operatingSystem": "Windows",
         "applicationCategory": "UtilitiesApplication",
-        "description": "Local-first Windows desktop AI assistant built in Python 3.13 featuring voice commands, screen OCR automation, interactive teaching, and automated web and document workflows.",
+        "description": "Local-first Windows desktop AI assistant built in Python 3.13 featuring voice commands, screen OCR automation, interactive teaching workflows, and automated web and document execution.",
         "author": {
           "@id": "https://gauravsar27089-create.github.io/#person"
         },
         "publisher": {
           "@id": "https://gauravsar27089-create.github.io/#hyperdigitracy"
-        }
-      },
-      {
-        "@type": "SoftwareSourceCode",
-        "@id": "https://github.com/gauravsar27089-create/python-project#source",
-        "name": "Custom Python Database System",
-        "programmingLanguage": "Python",
-        "codeRepository": "https://github.com/gauravsar27089-create/python-project",
-        "description": "Structured data storage and retrieval system built using Python and PyMySQL.",
-        "author": {
-          "@id": "https://gauravsar27089-create.github.io/#person"
         }
       }
     ]
@@ -629,7 +618,7 @@
       inset: 0;
       pointer-events: none;
       opacity: 0;
-      background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight), transparent 65%);
+      background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight), transparent 65%);
       transition: opacity 0.3s ease;
     }
 
@@ -643,6 +632,43 @@
       .card:hover::before {
         opacity: 1;
       }
+    }
+
+    .featured-card {
+      padding: 1.85rem;
+    }
+
+    .featured-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 1.75rem;
+      align-items: start;
+      position: relative;
+    }
+
+    .feature-list {
+      list-style: none;
+      border-left: 1px solid var(--line);
+      padding-left: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .feature-list li {
+      font-size: 0.89rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .feature-list li strong {
+      display: block;
+      font-family: var(--mono);
+      font-size: 0.71rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.14rem;
     }
 
     .card-top {
@@ -691,6 +717,11 @@
       font-weight: 650;
       margin-top: 0.3rem;
       position: relative;
+    }
+
+    .featured-card h3 {
+      font-size: 1.38rem;
+      margin-top: 0;
     }
 
     .card p {
@@ -873,15 +904,18 @@
       .meta-strip,
       .about-grid,
       .grid-2,
+      .featured-grid,
       .stack-grid {
         grid-template-columns: 1fr;
       }
-      .principles {
+      .principles,
+      .feature-list {
         border-left: none;
         border-top: 1px solid var(--line);
         padding-left: 0;
-        padding-top: 1.25rem;
+        padding-top: 1.2rem;
       }
+      .featured-card { padding: 1.5rem; }
       .section { padding: 3.25rem 0; }
     }
 
@@ -929,7 +963,7 @@
         <nav class="nav" aria-label="Primary">
           <a href="#about">About</a>
           <a href="#venture">Venture</a>
-          <a href="#builds">Builds</a>
+          <a href="#builds">Build</a>
           <a href="#connect">Connect</a>
         </nav>
 
@@ -959,7 +993,7 @@
 
       <div class="hero-actions hero-in">
         <a href="#builds" class="btn btn-primary">
-          <span>Explore Builds</span>
+          <span>View Flagship Build</span>
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a href="https://seva-alert.blogspot.com/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
@@ -994,7 +1028,7 @@
       <div class="about-grid">
         <div class="about-copy">
           <p>
-            I am <strong>Gaurav Sarode</strong> (Gaurav Balasaheb Sarode), a Computer Engineering diploma student and founder of <strong>Hyperdigitracy</strong>. My work sits at the intersection of practical desktop automation, structured data tools, and accessible public information portals.
+            I am <strong>Gaurav Sarode</strong> (Gaurav Balasaheb Sarode), a Computer Engineering diploma student and founder of <strong>Hyperdigitracy</strong>. My work sits at the intersection of practical desktop automation, local-first AI workflows, and accessible public information portals.
           </p>
           <p>
             I prefer shipping small, dependable utilities over inflated software promises—focusing on clean workflows, local-first control, and clear Marathi and English citizen services.
@@ -1059,49 +1093,50 @@
       </div>
     </section>
 
-    <!-- 03 Builds -->
+    <!-- 03 Flagship Build -->
     <section class="section reveal" id="builds" aria-labelledby="builds-title">
       <div class="section-head">
         <span class="section-index">03</span>
-        <h2 id="builds-title">Selected Builds</h2>
+        <h2 id="builds-title">Flagship Build</h2>
       </div>
 
-      <div class="grid-2">
-        <article class="card spotlight">
+      <article class="card spotlight featured-card">
+        <div class="card-top">
+          <span class="card-kicker">Desktop Assistant &middot; Windows</span>
+          <span class="status dev"><i aria-hidden="true"></i>In Development</span>
+        </div>
+
+        <div class="featured-grid">
           <div>
-            <div class="card-top">
-              <span class="card-kicker">Desktop Assistant</span>
-              <span class="status dev"><i aria-hidden="true"></i>In Development</span>
-            </div>
             <h3>Swamiraj AI</h3>
             <p>
-              Local-first Windows desktop AI assistant built in Python 3.13 featuring voice commands, screen OCR automation, interactive teaching workflows, and automated web and document execution.
+              Local-first Windows desktop AI assistant built in Python 3.13 featuring voice commands, screen OCR automation, interactive teaching workflows, and automated web and document execution—designed for practical daily tasks on personal hardware.
             </p>
           </div>
-          <div class="tags">
-            <span class="tag">Python 3.13</span>
-            <span class="tag">Windows</span>
-            <span class="tag">Voice &amp; OCR</span>
-          </div>
-        </article>
 
-        <article class="card spotlight">
-          <div>
-            <div class="card-top">
-              <span class="card-kicker">Data Systems</span>
-              <span class="status live"><i aria-hidden="true"></i>Public Repo</span>
-            </div>
-            <h3>Custom Python Database System</h3>
-            <p>
-              Structured data storage and retrieval system implemented using Python and PyMySQL, built to practice clean database operations and repeatable CRUD handling.
-            </p>
-          </div>
-          <a href="https://github.com/gauravsar27089-create/python-project" class="card-link" target="_blank" rel="noopener noreferrer">
-            <span>View GitHub Repository</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-      </div>
+          <ul class="feature-list" aria-label="Core modules">
+            <li>
+              <strong>Voice &amp; STT Pipeline</strong>
+              Low-latency speech recognition with local offline fallback for hands-free desktop control.
+            </li>
+            <li>
+              <strong>Screen OCR &amp; Teach Mode</strong>
+              Visual screen understanding and interactive workflow learning for repeatable portal tasks.
+            </li>
+            <li>
+              <strong>Web &amp; Document Workflows</strong>
+              Automated portal routing, research checks, and structured Word document generation.
+            </li>
+          </ul>
+        </div>
+
+        <div class="tags">
+          <span class="tag">Python 3.13</span>
+          <span class="tag">Windows</span>
+          <span class="tag">Voice &amp; OCR</span>
+          <span class="tag">DOCX Automation</span>
+        </div>
+      </article>
     </section>
 
     <!-- 04 Stack -->
@@ -1131,10 +1166,10 @@
         </div>
 
         <div class="stack-group">
-          <h3>Data &amp; Tools</h3>
+          <h3>Tools &amp; Design</h3>
           <ul class="stack-list">
-            <li>PyMySQL</li>
             <li>Git &amp; GitHub Pages</li>
+            <li>Document Automation (DOCX)</li>
             <li>Figma UI &amp; Identity Layouts</li>
           </ul>
         </div>
@@ -1162,11 +1197,6 @@
         <a href="https://www.linkedin.com/in/gaurav-sarode-219686408" class="link-pill" target="_blank" rel="me noopener noreferrer">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
           <span>LinkedIn</span>
-        </a>
-
-        <a href="https://github.com/gauravsar27089-create/python-project" class="link-pill" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-          <span>Python Project Repo</span>
         </a>
 
         <button type="button" class="link-pill" id="copyLinkBtn">
